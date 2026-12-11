@@ -1,0 +1,10 @@
+parameters:
+    level: 8
+    treatPhpDocTypesAsCertain: false
+    parallel:
+        maximumNumberOfProcesses: 1
+    paths:
+        - src
+        - tests
+        - examples
+    tmpDir: .phpstan-cache

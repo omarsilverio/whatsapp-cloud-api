@@ -1,0 +1,13 @@
+/vendor/
+/.phpunit.cache/
+/.phpstan-cache/
+/.phpdoc/
+/.idea/
+/.vscode/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.log
+/build/
+/.legacy-backup/
