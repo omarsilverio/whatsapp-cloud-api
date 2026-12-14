@@ -8,7 +8,7 @@ Suite PHPUnit: **152 casos, 325 aserciones**, sin credenciales ni llamadas reale
 
 Se comprueban paginación completa y diferida, filtros, idiomas, cursores repetidos y límites; payloads y serialización; aislamiento de cuentas; errores de Graph y transporte; ausencia de reintentos de escrituras; protección de rutas, origen y autenticación; contratos HTTP de los servicios; subidas multipart y límites; descargas con SHA-256 hexadecimal/base64, redirecciones y tamaño; firma exacta y tamaño de webhooks, handshake, lotes y campos desconocidos.
 
-PHP 8.5 se incluyó en GitHub Actions, junto con resolución de dependencias mínimas. Esa matriz necesita ejecutarse en GitHub antes de afirmar validación en 8.5. Las dependencias mínimas no se han probado localmente.
+La [ejecución de GitHub Actions 49318220549](https://github.com/omarsilverio/whatsapp-cloud-api/actions/runs/49318220549) del código en el commit `1a43f26f27b535f3d86fdaa73786a0b90834ad55` terminó correctamente en sus **ocho trabajos**: PHP 8.2, 8.3, 8.4 y 8.5, cada uno con dependencias fijadas y mínimas. Todos ejecutaron PHPUnit y la auditoría de dependencias; los cuatro trabajos con dependencias fijadas también ejecutaron PHPStan y PSR-12.
 
 ## Calidad y distribución
 
@@ -17,6 +17,7 @@ PHP 8.5 se incluyó en GitHub Actions, junto con resolución de dependencias mí
 - `composer audit`: sin avisos de vulnerabilidades conocidas en las dependencias del SDK al ejecutar la consulta.
 - phpDocumentor: HTML generado desde el código, sin errores en el informe de documentación.
 - `composer archive`: archivo ZIP generado e inspeccionado; no incluye vendor, tests, respaldo, cachés, `.env`, `.git` ni directorios de build.
+- Repositorio público creado y código subido: [omarsilverio/whatsapp-cloud-api](https://github.com/omarsilverio/whatsapp-cloud-api). El registro en Packagist y una etiqueta estable siguen pendientes.
 
 La herramienta phpDocumentor se instaló por separado en una carpeta temporal y no forma parte de las dependencias del paquete. Su entorno tiene un aviso de severidad baja en Flysystem 1 por normalización de rutas con UTF-8 malformado; se utilizó únicamente con fuentes locales y rutas confiables, sin procesar entradas externas. El SDK no depende de Flysystem.
 

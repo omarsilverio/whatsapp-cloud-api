@@ -6,7 +6,16 @@ Este proyecto no está afiliado a Meta. La aceptación de una petición no garan
 
 ## Estado e instalación
 
-Nombre del paquete: `omarsilverio/whatsapp-cloud-api`. La publicación en GitHub y el registro en Packagist son pasos distintos; consulta [Publicación](docs/RELEASING.md). Hasta que exista una versión estable registrada en Packagist, no se debe asumir que `composer require` puede resolverla desde el índice público.
+Nombre del paquete: `omarsilverio/whatsapp-cloud-api`. El código ya está disponible en [GitHub](https://github.com/omarsilverio/whatsapp-cloud-api). La publicación en GitHub y el registro en Packagist son pasos distintos; consulta [Publicación](docs/RELEASING.md). Hasta que exista una versión estable registrada en Packagist, no se debe asumir que `composer require` puede resolverla desde el índice público.
+
+Para instalar ahora desde GitHub, ejecuta en tu aplicación:
+
+```bash
+composer config repositories.whatsapp-cloud-api vcs https://github.com/omarsilverio/whatsapp-cloud-api
+composer require omarsilverio/whatsapp-cloud-api:dev-main
+```
+
+`dev-main` sigue la rama de desarrollo; aún no es una versión estable publicada. La [matriz de CI verificada](https://github.com/omarsilverio/whatsapp-cloud-api/actions/runs/49318220549) pasó sus ocho trabajos para PHP 8.2–8.5 y dependencias fijadas/mínimas. Consulta el alcance de estas pruebas en [VALIDATION.md](docs/VALIDATION.md).
 
 Para desarrollo local:
 

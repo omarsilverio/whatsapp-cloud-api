@@ -75,8 +75,7 @@
             "/composer.lock",
             "/phpunit.xml",
             "/phpstan.neon",
-            "/phpcs.xml",
-            "/phpdoc.xml"
+            "/phpcs.xml"
         ]
     },
     "homepage": "https://github.com/omarsilverio/whatsapp-cloud-api",
